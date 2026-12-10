@@ -35,6 +35,9 @@ Last updated: 17 October 2026. Recent Amazon orders have been checked against th
 * Span 80 (sorbitan oleate; 125 ml bottle)
 * Activated charcoal
 * Diatomaceous earth
+* Coomassie Brilliant Blue G-250 powder
+* BSA, Fraction V, protease-free
+* Nickel NTA agarose beads, regular and magnetic (not much, $$)
 
 ### Plant Tissue Culture
 
