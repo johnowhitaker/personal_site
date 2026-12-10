@@ -9,8 +9,59 @@
 <link>https://johnowhitaker.dev/</link>
 <atom:link href="https://johnowhitaker.dev/index.xml" rel="self" type="application/rss+xml"/>
 <description></description>
-<generator>quarto-1.11.9</generator>
-<lastBuildDate>Sat, 17 Oct 2026 00:00:00 GMT</lastBuildDate>
+<generator>quarto-1.12.3</generator>
+<lastBuildDate>Tue, 08 Dec 2026 00:00:00 GMT</lastBuildDate>
+<item>
+  <title>November Round-Up</title>
+  <link>https://johnowhitaker.dev/posts/nov26_updates.html</link>
+  <description><![CDATA[ 
+
+
+
+
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://johnowhitaker.dev/posts/images/oilwater.jpeg" class="img-fluid figure-img"></p>
+<figcaption>Fun with oil and water</figcaption>
+</figure>
+</div>
+<p>I’ve been happily busy with work at Dayhoff Labs, diving into the world of computational chemistry and biology. But this has left this blog somewhat neglected! Listing out some little side-projects here for posterity, if I have time I’ll add pics and expand descriptions in the next little while but at least this minimal list absolves me of guilt for not writing about them at all.</p>
+<ul>
+<li>Depositing copper onto glass with a laser. <a href="https://x.com/johnowhitaker/status/2124686567688290777?a=u76VG_Ky2JJkddBqvII&amp;s=20">Tweet</a>. <a href="https://www.youtube.com/watch?v=w3jV58_Vv24">Video</a> inspiration. I tried the ‘best’ recipe from the video but it isn’t stable for storage, stuff settles out (0.39g glycerol, 1.25ml 1M NaOH, 0.25g CuSO4-5H2O, 3.5ml ethanol, water to 10ml). I also tried making rochelle salt(0.56g potassium bitartrate, 0.25g sodium bicarb in 100ml water -&gt; 30mM rochelle salt) then adding less copper sulphate (0.1g maybe?), a little glycerol and NaOH (I think 0.5ml of each?) and that worked too, will dial it in and share a proper recipe if I get time.</li>
+<li>Oh heating a paperclip and dunking it in the above gives and interesting brassy coating BTW.</li>
+<li>“Six or Seven” isn’t over-represented in data vs “five or siz” despite the meme. <a href="https://x.com/johnowhitaker/status/2123833174908383242?a=rvvVLQ8rBMcNe-5vocY&amp;s=20">Tweet</a></li>
+<li><a href="https://x.com/johnowhitaker/status/2128702979209621818?a=Pq7wLfLh1feG5wwWMVE&amp;s=20">Infinite stick</a></li>
+<li>New record of an agricultural pest to Portland, fortunately main host plant is a non-native ornamental. <a href="https://x.com/johnowhitaker/status/2125680476673503548?a=lDCkFOe5cuPIe2W53Ok&amp;s=20">Tweet</a>, <a href="https://www.inaturalist.org/observations/416932604">inat</a></li>
+<li>So far unsuccessful attempts at DVD holography, <a href="https://x.com/johnowhitaker/status/2122827246541136318?a=YSt6TS3B-wSySuTlOrY&amp;s=20">Tweet</a></li>
+<li>I made a lipophilic sorbitan monooleate interfacial mesophase f.t. lamellar liquid-crystalline myelin figures apparently. (I left some stuff in a beaker and chemistry happened on the boundaries between water droplets and the oil around them).<a href="https://x.com/johnowhitaker/status/2121103993221079130?a=mz3dtdjBgDy9PI9Egzo&amp;s=20">Tweet</a>. First picture in this post.</li>
+<li>I made a pair of very nice precise syringe pumps from old ender 3 clones. Design files. Deserves its own post, had some droplet gen working, lots of fun to be had with this when time permits.</li>
+<li>DNA barcoding confirms the ID of our leaf mining moths. <a href="https://www.youtube.com/shorts/xuFLwz3ppsc">Short</a>.</li>
+<li>DVD zoetropes. <a href="https://x.com/johnowhitaker/status/2117784452617458106?a=nvQ9N4c9EAek0bkJptc&amp;s=20">Tweet</a> with video</li>
+<li>Ran a PCR workshop with some DIYBio people, fun (long) and mixed results, I let people pick their own primers and we had some long ones designed for qPCR, so not perfect results but might re-try with some of the keenest beans to see if we can dial in the protocol.</li>
+<li>I now have access to a shared lab + desk I’m renting for work, yay.</li>
+<li>Oh I have a diode laser cutter now made from another old ender 3 clone (I bought 3 from a defunct print farm, 2 for syringe pumps one for this and 4 axes and some control boards left over).</li>
+<li>OK that’s about all the ones I can remember right now offhand, TODO update and expand, or declare this good enough and get back to work.</li>
+</ul>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://johnowhitaker.dev/posts/images/pcr_workshop.png" class="img-fluid figure-img"></p>
+<figcaption>Confusing gel from PCR workshop</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://media.printables.com/media/prints/46feb731-7413-4a05-b48d-85a01f2c423b/images/14568227_1b0b1b8d-31b4-498f-810c-701ed753f3bf_f63d6ec1-ed48-4149-b3ae-e8e9bdb179b9/thumbs/inside/1600x1200/jpeg/hxmi5r-buaa4kdd.webp" class="img-fluid figure-img"></p>
+<figcaption>Syringe pump</figcaption>
+</figure>
+</div>
+
+
+
+ ]]></description>
+  <category>misc</category>
+  <guid>https://johnowhitaker.dev/posts/nov26_updates.html</guid>
+  <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+</item>
 <item>
   <title>Poppy PCR - Analyzing the DNA of a California Poppy Mutant</title>
   <link>https://johnowhitaker.dev/posts/poppy_pcr.html</link>
@@ -1339,43 +1390,6 @@ font-style: inherit;">return</span> turn, speed, emission, gate, proposal, hidde
   <guid>https://johnowhitaker.dev/mini-hw-projects/asgg2.html</guid>
   <pubDate>Thu, 02 Apr 2026 00:00:00 GMT</pubDate>
   <media:content url="https://johnowhitaker.dev/mini-hw-projects/images/ruby_closeup.png" medium="image" type="image/png" height="139" width="144"/>
-</item>
-<item>
-  <title>DNA quantification with a visible light spectrometer</title>
-  <link>https://johnowhitaker.dev/posts/dnaq.html</link>
-  <description><![CDATA[ 
-
-
-
-
-<p>In microbio, a common procedure is a ‘miniprep’, where plasmid DNA is extracted from bacteria (often e. coli, which is good at making lots of copies) for insertion into some other organism. I’ve done a few, but had no good way to know if they worked! Typical approaches look at absorption at 260nm, and I don’t have a UV spectrometer. In this post I’ll show my trick for getting around this problem to estimate DNA concentration with my existing cobbled-together visible light spectrometer.</p>
-<p>The key trick is to mix a small amount of the DNA sample with a dye that binds to DNA and fluoresces when illuminated with visible light. I used SeeGreen <a href="https://www.minipcr.com/product/seegreen-nucleic-acid-gel-stain/">stain</a> - I prepared a dilution with 2uL of stain in 20ml water, and then mix 1uL of DNA into 100uL of the diluted stain. A blue LED shines down into the sample. I use some yellow film to block most of this blue light from reaching the camera in the spectrometer, and instead look at the intensity of the green fluorescence emitted by the dye. The more DNA there is, the more dye binds and fluoresces, so this gives us a way to estimate DNA concentration.</p>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="https://johnowhitaker.dev/posts/images/dnaq1.png" class="img-fluid figure-img"></p>
-<figcaption>Illuminating the sample with a blue LED</figcaption>
-</figure>
-</div>
-<p>We also need a reference with known concentration. I used some spare plasmid I had on hand to make a 500ng/uL reference (well, I had to add 5uL of 100ng/uL DNA to the diluted stain, but close enough). And then as a baseline I made several vials to which no DNA was added. Here are the results, looking at a sample from my most recent miniprep and comparing to the standard and the two baseline samples:</p>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="https://johnowhitaker.dev/posts/images/dnaq2.png" class="img-fluid figure-img"></p>
-<figcaption>Comparing spectra</figcaption>
-</figure>
-</div>
-<p>Code is <a href="https://gist.github.com/johnowhitaker/3aa41553b027c29d307766fcc06a79cf">here</a> for the curious. Since the exact figures you’ll get vary depending on choices like the bounding box used in the image, I did some quick bootstrapping to give a range of values, picking a final estimate of 687 ng/µL (90% CI: 507–845).</p>
-<p><img src="https://johnowhitaker.dev/posts/images/dnaq3.png" class="img-fluid"></p>
-<p>Note, the confidence interval there only accounts for the variability of the image analysis. There could be additional variation from bad light sealing in the spectrometer, volume measurement errors, the fact that my reference sample was from a few uL of old DNA in a tube that had been shaken up, etc etc. I suspect the reference might be more like 300 ng/µL than 500, for example, which would knock the estimate down to around 400 ng/µL. Still, the miniprep kit targets 30-50ug total in 100uL elution, and I did try to stack the odds in my favour, so the estimate is in the right ballpark.</p>
-<p>Importantly, the estimate is not 0, which is what I was really worried about :) If I wanted more precision, I’d do repeat estimates, average over multiple exposures, and make up more known reference samples. But for what I want, this is more than good enough to move on to the next steps of my project. Although I will want to do a gel to assess the quality of the DNA too - once I get my hands on a DNA ladder. At the moment we know there is DNA, but not how much is plasmid vs genomic junk that might have made it through :)</p>
-<p>Anyway, that’s all, see you in the next one.</p>
-
-
-
- ]]></description>
-  <category>bio</category>
-  <category>mini-hw-projects</category>
-  <guid>https://johnowhitaker.dev/posts/dnaq.html</guid>
-  <pubDate>Thu, 19 Mar 2026 00:00:00 GMT</pubDate>
 </item>
 </channel>
 </rss>
